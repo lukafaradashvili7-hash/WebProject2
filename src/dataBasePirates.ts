@@ -13,7 +13,7 @@ export const pirates = {
 
   whitebeard: new Pirate(
     'Edward Newgate',
-    5046000000,
+    5446000000,
     'Whitebeard Pirates',
     "Known as Whitebeard. Once considered the world's strongest man and one of the Four Emperors.",
     'imgs/whitebeard.jpg'
@@ -21,7 +21,7 @@ export const pirates = {
 
   shanks: new Pirate(
     'Shanks',
-    4048900000,
+    5338900000,
     'Red Hair Pirates',
     'One of the Four Emperors. A powerful Haki user and former member of the Roger Pirates.',
     'imgs/shanks.jpg'
@@ -29,7 +29,7 @@ export const pirates = {
 
   luffy: new Pirate(
     'Monkey D. Luffy',
-    3000000000,
+    5200000000,
     'Straw Hat Pirates',
     'Captain of the Straw Hat Pirates. Dreams of becoming the Pirate King.',
     'imgs/luffy.jpg'
@@ -77,7 +77,7 @@ export const pirates = {
 
   zoro: new Pirate(
     'Roronoa Zoro',
-    1111000000,
+    5111000000,
     'Straw Hat Pirates',
     "Master swordsman using the Three Sword Style. Aims to become the world's strongest swordsman.",
     'imgs/zoro.jpg'
@@ -153,7 +153,7 @@ export const pirates = {
 
   nami: new Pirate(
     'Nami',
-    366000000,
+    4960000000,
     'Straw Hat Pirates',
     'Skilled navigator and weather expert who dreams of drawing a world map.',
     'imgs/nami.png'
@@ -161,7 +161,7 @@ export const pirates = {
 
   sanji: new Pirate(
     'Sanji',
-    1032000000,
+    4932000000,
     'Straw Hat Pirates',
     'Crew cook and martial artist who fights with powerful kicks.',
     'imgs/sanji.jpg'
@@ -185,7 +185,7 @@ export const pirates = {
 
   robin: new Pirate(
     'Nico Robin',
-    930000000,
+    4930000000,
     'Straw Hat Pirates',
     "Archaeologist able to read ancient texts and uncover the world's hidden history.",
     'imgs/robin.jpg'

@@ -977,63 +977,198 @@ color: #E6E6E6; */
         0 8px 20px rgba(0, 0, 0, 0.5);
 }
 
-.bounty-form{
-display: flex;
-flex-direction: column;
-gap:10px;
- align-items: center;
-height: fit-content;
+.bounty-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    height: fit-content;
+
+    padding: 20px;
+    background:
+        linear-gradient(145deg, #382317, #21140D);
+    border: 2px solid #A77B39;
+    border-radius: 12px;
+    box-shadow:
+        0 5px 15px rgba(0, 0, 0, 0.5),
+        inset 0 0 12px rgba(0, 0, 0, 0.35);
 }
 
-.custom-select {
+/* Pirate selector */
+
+.custom_select {
     display: flex;
     flex-direction: column;
     width: 250px;
     position: relative;
 }
 
-#selectedPirate {
+#displayedPirate {
     display: flex;
     align-items: center;
     gap: 12px;
     width: 100%;
-    padding: 12px;
+    padding: 10px;
     cursor: pointer;
+
+    background: linear-gradient(180deg, #533521, #342116);
+    color: #F8E7BF;
+    border: 2px solid #B88A43;
+    border-radius: 8px;
+
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+
+    box-shadow:
+        inset 0 1px 4px rgba(255, 220, 150, 0.12),
+        0 3px 6px rgba(0, 0, 0, 0.3);
+
+    transition: 0.2s ease;
 }
+
+#displayedPirate:hover {
+    border-color: #E5BD6D;
+    background: linear-gradient(180deg, #68452B, #422A1A);
+}
+
+#displayedPirate span {
+    flex: 1;
+    text-align: left;
+}
+
+#displayedPirate img,
+.pirateOption img {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #C49A54;
+    flex-shrink: 0;
+}
+
+/* Dropdown */
+
 .pirateOptionPool {
     display: flex;
     flex-direction: column;
-
-
     width: 100%;
     max-height: 250px;
     overflow-y: auto;
 
-    background: #3D2B1F;
-    border: 1px solid #D4AF37;
-  
+    background: linear-gradient(145deg, #382418, #24170F);
+    border: 2px solid #A77B39;
+    border-radius: 8px;
+
+    box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.4);
 }
-.pirateOption{
-     display: flex;
+
+.pirateOption {
+    display: flex;
     align-items: center;
     gap: 12px;
     padding: 10px;
     cursor: pointer;
-    color: #F8F1D4;
+
+    color: #F8E7BF;
+    font-size: 15px;
+
+    border-bottom: 1px solid rgba(183, 137, 65, 0.25);
+    transition: 0.2s ease;
 }
-.pirateOption img,
-#displayedPirate img {
-    width: 40px;
-    height: 40px;
-    object-fit: cover;
-    border-radius: 5px;
-    flex-shrink: 0;
-}
+
 .pirateOption:hover {
-    background: #5A4030;
+    background: linear-gradient(90deg, #76502D, #49301D);
+    color: #FFE7AC;
 }
-.hidden{
-    display:none;
+
+.pirateOption:last-child {
+    border-bottom: none;
+}
+
+/* Bounty input */
+
+#bountysize {
+    box-sizing: border-box;
+    width: 250px;
+    padding: 12px 14px;
+
+    background: linear-gradient(180deg, #24170F, #382317);
+    color: #F8E7BF;
+
+    border: 2px solid #A77B39;
+    border-radius: 8px;
+    outline: none;
+
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: bold;
+
+    box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.4);
+    transition: 0.2s ease;
+}
+
+#bountysize:focus {
+    border-color: #E2B95E;
+    box-shadow:
+        0 0 8px rgba(212, 175, 55, 0.25),
+        inset 0 2px 6px rgba(0, 0, 0, 0.4);
+}
+
+/* Increase bounty */
+
+#increaseBounty {
+    width: 250px;
+    padding: 13px;
+
+    background: linear-gradient(180deg, #A7442D, #74291D);
+    color: #FFE8BD;
+
+    border: 2px solid #D0A052;
+    border-radius: 9px;
+
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 0.6px;
+
+    cursor: pointer;
+
+    box-shadow:
+        inset 0 1px 3px rgba(255, 220, 150, 0.2),
+        0 4px 8px rgba(0, 0, 0, 0.4);
+
+    transition: 0.2s ease;
+}
+
+#increaseBounty:hover {
+    background: linear-gradient(180deg, #C15737, #913522);
+    border-color: #F0CE82;
+    color: #FFF2D5;
+}
+
+#increaseBounty:active {
+    background: #68251B;
+}
+
+/* Scrollbar */
+
+.pirateOptionPool::-webkit-scrollbar {
+    width: 7px;
+}
+
+.pirateOptionPool::-webkit-scrollbar-track {
+    background: #21140D;
+}
+
+.pirateOptionPool::-webkit-scrollbar-thumb {
+    background: linear-gradient(#D0A052, #8D622E);
+    border-radius: 8px;
+    border: 1px solid #382317;
+}
+
+.hidden {
+    display: none;
 }
 
 

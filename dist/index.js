@@ -1,2 +1,4 @@
-"use strict";
-Object.defineProperty(exports, "__esModule", { value: true });
+import { initializePirateDropdown } from "./components/pirateDropDown.js";
+import { initializeLeaderboard } from "./components/pirateLeaderboard.js";
+initializeLeaderboard();
+initializePirateDropdown();
