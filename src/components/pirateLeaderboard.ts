@@ -1,4 +1,4 @@
-import { pirates } from '../dataBasePirates.js';
+import { pirates } from '../data/dataBasePirates.js';
 import Pirate from '../classPirate.js';
 
 let topTenPirates:Array <Pirate>=[] ;

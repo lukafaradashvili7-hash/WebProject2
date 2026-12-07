@@ -763,7 +763,7 @@ font-size: 25px;
 .battles li::before{
     content:"⚔️";
 }
-#apply{
+#applyButton{
      margin-top: 2%;
      margin-left:35%;
     border:2px solid #8A624A;
@@ -790,7 +790,7 @@ padding:5px 20px;
     transform:translateY(-2px);
   
 }
-#noapply {
+#applyButton.noApply {
      margin-top: 2%;
      margin-left:30%;
     border:2px solid #8A624A;

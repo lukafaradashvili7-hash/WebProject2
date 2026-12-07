@@ -1,5 +1,5 @@
 import { increaseBounty } from "./pirateLeaderboard.js";
-import{pirates} from "../dataBasePirates.js"
+import{pirates} from "../data/dataBasePirates.js"
 
 
 export function initializePirateDropdown(): void {
