@@ -1,4 +1,4 @@
-let currentCrew = '';
+/*let currentCrew = '';
 
 document.getElementById('first').addEventListener('click', () => {
   if (document.querySelector('.expanded__details').style.display == 'block') {
@@ -116,3 +116,4 @@ document
         .classList.remove('active');
     }
   });
+*/

@@ -1,4 +1,4 @@
-import Pirate from '../classPirate.js';
+import Pirate from '../classes/classPirate.js';
 
 export const pirates = {
   // ===== LEGENDARY PIRATES =====
@@ -513,6 +513,185 @@ export const pirates = {
     null,
     'Big Mom Pirates',
     'A member of the Charlotte Family and a skilled swordswoman.',
+    '',
+    false
+  ),
+
+  bepo: new Pirate(
+    'Bepo',
+    null,
+    'Heart Pirates',
+    'The Heart Pirates’ navigator, a mink bear from Zou.',
+    '',
+    false
+  ),
+
+  shachi: new Pirate(
+    'Shachi',
+    null,
+    'Heart Pirates',
+    'A member of the Heart Pirates who fights alongside Penguin.',
+    '',
+    false
+  ),
+
+  penguin: new Pirate(
+    'Penguin',
+    null,
+    'Heart Pirates',
+    'A member of the Heart Pirates and a close companion of Shachi.',
+    '',
+    false
+  ),
+
+  jean_bart: new Pirate(
+    'Jean Bart',
+    null,
+    'Heart Pirates',
+    'A former slave who joined the Heart Pirates after being rescued by Law.',
+    '',
+    false
+  ),
+
+  capone_bege: new Pirate(
+    'Capone Bege',
+    null,
+    'Fire Tank Pirates',
+    'Captain of the Fire Tank Pirates and a member of the Worst Generation. He possesses the Castle-Castle Fruit.',
+    '',
+    true
+  ),
+
+  vito: new Pirate(
+    'Vito',
+    null,
+    'Fire Tank Pirates',
+    'A member of the Fire Tank Pirates who serves as Bege’s advisor.',
+    '',
+    false
+  ),
+
+  gotti: new Pirate(
+    'Gotti',
+    null,
+    'Fire Tank Pirates',
+    'A combatant of the Fire Tank Pirates and one of Bege’s trusted men.',
+    '',
+    false
+  ),
+
+  chiffon: new Pirate(
+    'Charlotte Chiffon',
+    null,
+    'Fire Tank Pirates',
+    'A member of the Charlotte Family and Bege’s wife.',
+    '',
+    false
+  ),
+
+  gangster_gastar: new Pirate(
+    'Gastar',
+    null,
+    'Fire Tank Pirates',
+    'A member of the Fire Tank Pirates.',
+    '',
+    false
+  ),
+
+  fisher_tiger: new Pirate(
+    'Fisher Tiger',
+    null,
+    'Sun Pirates',
+    'Founder and original captain of the Sun Pirates. He was a legendary fish-man who liberated slaves from Mary Geoise.',
+    '',
+    true
+  ),
+  aladine: new Pirate(
+    'Aladine',
+    null,
+    'Sun Pirates',
+    'A former member of the Sun Pirates who served as their doctor and later became their captain.',
+    '',
+    false
+  ),
+
+  wadatsumi: new Pirate(
+    'Wadatsumi',
+    null,
+    'Sun Pirates',
+    'A giant-sized fish-man who allied himself with the Sun Pirates.',
+    '',
+    false
+  ),
+
+  boa_hancock: new Pirate(
+    'Boa Hancock',
+    null,
+    'Kuja Pirates',
+    'Captain of the Kuja Pirates and empress of Amazon Lily. She possesses the Love-Love Fruit.',
+    '',
+    true
+  ),
+
+  boa_sandersonia: new Pirate(
+    'Boa Sandersonia',
+    null,
+    'Kuja Pirates',
+    'One of Hancock’s younger sisters and a powerful Kuja warrior.',
+    '',
+    false
+  ),
+
+  boa_marigold: new Pirate(
+    'Boa Marigold',
+    null,
+    'Kuja Pirates',
+    'One of Hancock’s younger sisters and a skilled Kuja warrior.',
+    '',
+    false
+  ),
+
+  gloriosa: new Pirate(
+    'Gloriosa',
+    null,
+    'Kuja Pirates',
+    'A former empress of Amazon Lily who is associated with the Kuja Pirates.',
+    '',
+    false
+  ),
+
+  marguerite: new Pirate(
+    'Marguerite',
+    null,
+    'Kuja Pirates',
+    'A Kuja warrior who befriends Luffy during his stay on Amazon Lily.',
+    '',
+    false
+  ),
+
+  cavendish: new Pirate(
+    'Cavendish',
+    null,
+    'Beautiful Pirates',
+    'Captain of the Beautiful Pirates and a member of the Straw Hat Grand Fleet. He has an alter ego known as Hakuba.',
+    '',
+    true
+  ),
+
+  suleiman: new Pirate(
+    'Suleiman',
+    null,
+    'Beautiful Pirates',
+    'A former mercenary who joined the Beautiful Pirates under Cavendish.',
+    '',
+    false
+  ),
+
+  farul: new Pirate(
+    'Farul',
+    null,
+    'Beautiful Pirates',
+    'Cavendish’s loyal horse and companion.',
     '',
     false
   ),

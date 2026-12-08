@@ -3,13 +3,24 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
+  "lint-staged": {
+  "src/**/*.{ts,js}": [
+    "eslint --fix",
+    "prettier --write"
+  ]
+},
   "scripts": {
     "start": "node dist/index.js",
     "build": "tsc",
     "format": "prettier --write \"**/*.js\"",
- "test": "jest",
- "test:watch": "jest --watchAll"
-
+    "test": "jest",
+    "test:watch": "jest --watchAll",
+    "prepare": "husky",
+    "lint": "eslint src",
+    "lint:fix": "eslint src --fix",
+    "type-check": "tsc --noEmit",
+    "build:watch": "tsc --watch",
+    "test:coverage": "jest --coverage"
   },
   "repository": {
     "type": "git",
@@ -27,11 +38,17 @@
     "chalk": "^6.0.1"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@types/jest": "^30.0.0",
     "@typescript/native": "npm:typescript@^7.0.2",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "husky": "^9.1.7",
     "jest": "^30.5.2",
+    "lint-staged": "^17.7.0",
     "prettier": "^3.10.2",
     "ts-jest": "^29.4.15",
-    "typescript": "npm:@typescript/typescript6@^6.0.2"
+    "typescript": "npm:@typescript/typescript6@^6.0.2",
+    "typescript-eslint": "^8.75.0"
   }
 }
