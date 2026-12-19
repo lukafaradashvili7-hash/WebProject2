@@ -5,7 +5,7 @@ declare global {
   }
 } //konsolshi kodebis gasashvebad
 
-import { initializePirateDropdown } from './components/pirateDropDown.js';
+import { initializePirateDropdown } from './components/pirateDropdown.js';
 import { initializeLeaderboard } from './components/pirateLeaderboardInitialization.js';
 import { setupCrewCards } from './components/crewDetailsAsideDisplay.js';
 import { crews } from './data/crews/databaseCrews.js';

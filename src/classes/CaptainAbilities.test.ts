@@ -1,6 +1,6 @@
-import Captain from '../classes/CaptainAbilities.js';
-import Pirate from '../classes/classPirate.js';
-import Crew from '../classes/classCrew.js';
+import Captain from './CaptainAbilities.js';
+import Pirate from './classPirate.js';
+import Crew from './classCrew.js';
 
 describe('Captain class', () => {
   let crew: Crew;
@@ -22,50 +22,73 @@ describe('Captain class', () => {
     captain = crew.captain;
   });
 
-  test('properly changes captain', () => {
+  test('Should properly changes captain', () => {
+    //Arrange
     const zoro = new Pirate('Roronoa Zoro', 0, '', 'Swordsman', '', false);
     captain.changeRecruitmentStatus(true);
     captain.recruitMember(zoro);
+
+    //Act
     captain.assignNewCaptain(zoro);
+
+    //Assert
     expect(zoro === crew.captain.pirate).toBe(true);
   });
 
   test('Throws error when trying to assign outsider as new Captain', () => {
+    //Arrange
     const outsider = new Pirate('Roronoa Zoro', 0, '', 'Swordsman', '', false);
+
+    //Act+Assert
     expect(() => captain.assignNewCaptain(outsider!)).toThrow(
       'Pirate is not a member of this crew!'
     );
   });
 
-  test('Captain properly recruits new member in crew', () => {
+  test('Should properly recruits new member in crew by captaim', () => {
+    //Arrange
     const newMember = new Pirate('Roronoa Zoro', 0, '', 'Swordsman', '', false);
     captain.changeRecruitmentStatus(true);
+
+    //Act
     captain.recruitMember(newMember);
+
+    //Assert
     expect(captain.crew.members).toContain(newMember);
   });
 
   test('Throws error while Trying to add member when Recruitment is closed ', () => {
+    //Arrange
     captain.changeRecruitmentStatus(false);
-
     const newMember = new Pirate('Roronoa Zoro', 0, '', 'Swordsman', '', false);
 
+    //Act+Assert
     expect(() => captain.recruitMember(newMember)).toThrow(
       'Recruitment is Closed!'
     );
   });
 
-  test('Properly kicks member from crew', () => {
+  test('Should properly kicks member from crew', () => {
+    //Arrange
     const zoro = new Pirate('Roronoa Zoro', 0, '', 'Swordsman', '', false);
     captain.changeRecruitmentStatus(true);
     captain.recruitMember(zoro);
+
+    //Act
     captain.kickMember(zoro);
+
+    //Assert
     expect(captain.crew.members).not.toContain(zoro);
   });
 
-  test('Properly opens Crew Recruitment', () => {
+  test('Should properly opens Crew Recruitment', () => {
+    //Arrange
     const value: boolean = true;
+
+    //Act
     captain.changeRecruitmentStatus(value);
 
+    //Assert
     expect(crew.HasRecruitment).toBe(value);
   });
 });
